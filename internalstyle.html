@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* css selectors
+        id -#
+        class -.
+        element - element name
+        universal selector - *       */
+        #myid{
+            color: red;
+            background-color: greenyellow;
+            border-radius: 5px;
+            padding: 10px;
+            margin: 100px 20px 60px 20px;   
+        }
+        .myclass{
+            color: blue;
+            background-color: lightgray;
+            border: 1px solid black;
+            padding: 10px;
+            margin: 10px;
+        }
+        h2{
+            font-family: cursive, sans-serif;
+            font-size: 55px;
+        }
+        *{
+            font-family:cursive;
+            background-color: seashell
+        }
+    </style>
+</head>
+<body>
+    <!-- Internal CSS 
+     1.inline CSS- style written inside the tag
+     2.internal CSS- style written inside the head tag
+     3.external CSS- style written in a separate file and linked to the HTML file -->
+<h3 style="color:whitesmoke;background-color:firebrick;border: 6px dashed black;">1. Inline CSS</h3>
+<h2 id="myid">2. Internal CSS</h2>
+<h4 class="myclass">2. Internal CSS</h4>
+</body>
+
+</html>

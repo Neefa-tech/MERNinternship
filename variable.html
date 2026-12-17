@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // redeclare var,let,const 
+        // var-function scope, let and const-block scope
+        var day = "wednesday";
+        console.log(day);
+        {var day = "thursday";
+        console.log(day);}
+          </script>
+
+          <script>
+            // reclare let
+            let age = 20;
+            // document.write("Age is: ",+age); 
+            document.write(`Age is: ${age}`);
+        
+        {
+        let age = 25;
+        document.write(`Age is: ${age}`);
+        }
+
+          </script>
+          <script>
+            // redeclare const
+            const reg = 12345;
+            // document.write("Registration number is: ",+reg);
+            document.write(reg);
+            
+                const regno = 54321;
+                document.write(regno);
+            </script>
+            <script>
+                let a=10;
+                let b=20;
+                let sum = a+b;
+                console.log(sum);
+                let diff = a-b;
+                console.log(diff);
+                let mul = a*b;
+                console.log(mul);
+                let div = a/b;
+                console.log(div);
+                let mod = a%b;
+                console.log(mod);
+                let exp = a**b;
+                console.log(exp);
+                let inc = ++a;
+                console.log(inc);
+                let dec = --b;
+                console.log(dec);
+                
+            </script>
+</body>
+</html>
